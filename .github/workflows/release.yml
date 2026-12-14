@@ -13,7 +13,7 @@ jobs:
         contains(github.event.head_commit.message, 'Release')
     steps:
       - name: comment on release commit
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           script: |
             github.rest.repos.createCommitComment({
